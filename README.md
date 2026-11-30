@@ -2,7 +2,7 @@
 
 **Engenheiro de Software, co-founder da [Kise Studios](https://kisestudio.com.br)**
 
-Desenvolvo sites e aplicações web, da interface à integração com dados. Na Kise Studios, trabalho com experiências editoriais, sites de serviços e ferramentas para processos de negócio.
+Desenvolvo sites, aplicativos e aplicações web, partindo da interface à integração com dados. Na Kise Studios, trabalho com experiências editoriais, sites de serviços e ferramentas para processos de negócio.
 
 ## Projetos em destaque
 
